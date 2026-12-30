@@ -1,0 +1,21 @@
+{
+  "model": "",
+  "revision": "",
+  "quantization_or_dtype": "",
+  "engine": "",
+  "hardware": "",
+  "parallel_streams": null,
+  "enable_thinking": true,
+  "requested_reasoning_effort": "xhigh",
+  "actual_reasoning_effort": "",
+  "thinking_token_budget": 32768,
+  "context_per_stream": 36864,
+  "split_answer_budget_supported": null,
+  "temperature": 0,
+  "seed": 3407,
+  "choice_mode": "text",
+  "final_answer_only": true,
+  "store_reasoning_text": false,
+  "tools": false,
+  "notes": ""
+}

@@ -1,0 +1,35 @@
+{
+  "version": "UE-Q4-validation-20261229",
+  "requests": 1972,
+  "question_ids": 1552,
+  "distinct_prompt_strings": 1971,
+  "counts": {
+    "short": 972,
+    "choice": 420,
+    "swap": 420,
+    "extra": 160
+  },
+  "caps": {
+    "64": 972,
+    "16": 840,
+    "512": 128,
+    "1536": 32
+  },
+  "prompts_sha256": "d6e10596ef1bfa3dbbaa1fe150a3f65f9bb34e88235b1b45104090a3137d23aa",
+  "core_prompt_set": "dca8c138e8fa78a3e53a33a690e2cc5cc396bc9a5cb09255c073579c8799226b",
+  "core_order": "449b11df806db221724c8fd8b047497d1f538c0729f4299385337cf46c481255",
+  "supplement_panel": "2a40493c858b1aba4d4ac9ed2fd43ab361f6fae0800d0af16805c0e0721602ed",
+  "qwen_model": "Qwen/Qwen4-35B-A3B",
+  "qwen_revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "enable_thinking": true,
+  "reasoning_effort": "xhigh",
+  "thinking_token_budget": 32768,
+  "context_per_stream": 36864,
+  "seed": 3407,
+  "duplicated_prompt_ids": [
+    [
+      "C0670",
+      "C0717"
+    ]
+  ]
+}

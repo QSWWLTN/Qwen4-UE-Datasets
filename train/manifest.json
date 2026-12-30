@@ -1,0 +1,590 @@
+{
+  "corpus": "ueq4-a-xhigh-v4.0",
+  "initial_model": "Qwen/Qwen4-35B-A3B",
+  "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "branch": "A",
+  "adapter_init": "fresh",
+  "parent_adapter": null,
+  "enable_thinking": true,
+  "reasoning_effort": "xhigh",
+  "preserve_thinking": true,
+  "dtype": "uint32-le",
+  "mask_value": -100,
+  "label_shift": 0,
+  "truncation": false,
+  "train_split": "train",
+  "spans": "[start, close_think, end_exclusive] relative to the record. Copy ids[start:end_exclusive] into labels.",
+  "train": {
+    "rows": 99828,
+    "turns": 105272,
+    "tokens": 91663830,
+    "targets": 58870242,
+    "max_length": 5461,
+    "files": {
+      "train.jsonl": {
+        "bytes": 266542626,
+        "sha256": "76d9ac485d9f7efdee6dfda92a5018982df74326beea9343819f51e829f59b24"
+      },
+      "packed/train.u32le": {
+        "bytes": 366655320,
+        "sha256": "fd836884afb80ce12974ab5b1a4ecd13c25984ce9ea953c1ec359a100bcae3d8"
+      },
+      "plans/train.jsonl": {
+        "bytes": 70424632,
+        "sha256": "9960d29b7ca3f94eae104da475ab054cd0e9760e3d1d31afc428a7850eec8159"
+      }
+    }
+  },
+  "rows_per_shard": 5000,
+  "shards": [
+    {
+      "row_start": 0,
+      "rows": 5000,
+      "token_start": 0,
+      "tokens": 4607103,
+      "data": {
+        "file": "data/train-00001-of-00020.jsonl",
+        "bytes": 13387019,
+        "sha256": "751836f11a327eb81d3218fe97b919092900f344f5eef3618664f82ae37778f2",
+        "decoded_bytes": 13387019,
+        "decoded_sha256": "751836f11a327eb81d3218fe97b919092900f344f5eef3618664f82ae37778f2"
+      },
+      "plan": {
+        "file": "qwen4/plan-00001-of-00020.jsonl.gz",
+        "bytes": 1174328,
+        "sha256": "cae9452f2f4d278f885936b3e9232fab07b91cb54f4b32495060c79e560e8c1d",
+        "decoded_bytes": 3515327,
+        "decoded_sha256": "261f494952185cb73833a1310050c1be82145a788a35a5da83e8359bdbc718d0"
+      },
+      "packed": {
+        "file": "qwen4/token-00001-of-00020.u32le.gz",
+        "bytes": 3921624,
+        "sha256": "25df0b3f93764e678ba43fb2076bd20753e2470051a73786527bc60ce16e46af",
+        "decoded_bytes": 18428412,
+        "decoded_sha256": "4fac7c9e0ece38811774c93d3eff6fd5637d5e57d5b5dfee8678daf164778023"
+      }
+    },
+    {
+      "row_start": 5000,
+      "rows": 5000,
+      "token_start": 4607103,
+      "tokens": 4573431,
+      "data": {
+        "file": "data/train-00002-of-00020.jsonl",
+        "bytes": 13318006,
+        "sha256": "e5124569c728f2495d1afe7ed239e5307da22097c9e7e3874d1c574808fa0523",
+        "decoded_bytes": 13318006,
+        "decoded_sha256": "e5124569c728f2495d1afe7ed239e5307da22097c9e7e3874d1c574808fa0523"
+      },
+      "plan": {
+        "file": "qwen4/plan-00002-of-00020.jsonl.gz",
+        "bytes": 1175044,
+        "sha256": "87795c706bfcb8d9342a9c84e20a3ff3b19a77e0caa22580cc66890e13eaaf7a",
+        "decoded_bytes": 3536102,
+        "decoded_sha256": "dc6a0804a60c2528bb276186a6e1bc1392874f9659482ee63e046b8167c0084e"
+      },
+      "packed": {
+        "file": "qwen4/token-00002-of-00020.u32le.gz",
+        "bytes": 3910253,
+        "sha256": "700f61405eb79eeebf59fc1c0025bb2fabcfaeb6ec9004f8db0f44f04a6043d4",
+        "decoded_bytes": 18293724,
+        "decoded_sha256": "a0041af4ddabbb1c71899a801afc3c177f98de4479f675a07cb2f789ba0a3894"
+      }
+    },
+    {
+      "row_start": 10000,
+      "rows": 5000,
+      "token_start": 9180534,
+      "tokens": 4646047,
+      "data": {
+        "file": "data/train-00003-of-00020.jsonl",
+        "bytes": 13467361,
+        "sha256": "885fc033efe3420b470950e652a48cf851457565af30904dd9d3d4ba81457dae",
+        "decoded_bytes": 13467361,
+        "decoded_sha256": "885fc033efe3420b470950e652a48cf851457565af30904dd9d3d4ba81457dae"
+      },
+      "plan": {
+        "file": "qwen4/plan-00003-of-00020.jsonl.gz",
+        "bytes": 1171957,
+        "sha256": "e02248523dd88c4846d225a0725d7bc79de0ac51fb03e3ceaac61437e9bb9e25",
+        "decoded_bytes": 3509076,
+        "decoded_sha256": "b71e49422a170c753b325a134f25a109cbf5537b6a40e7e66a272525bdfd9d92"
+      },
+      "packed": {
+        "file": "qwen4/token-00003-of-00020.u32le.gz",
+        "bytes": 3960229,
+        "sha256": "9231cdd3e2e2effcc16569e329a56c7de59b85e314e5448c69e362fc56cf8adb",
+        "decoded_bytes": 18584188,
+        "decoded_sha256": "43fd21956c1a5bbdb201e5295a6e37e28d33780e32d05feac303e7704ba9eedc"
+      }
+    },
+    {
+      "row_start": 15000,
+      "rows": 5000,
+      "token_start": 13826581,
+      "tokens": 4542816,
+      "data": {
+        "file": "data/train-00004-of-00020.jsonl",
+        "bytes": 13266233,
+        "sha256": "92d8a859ff8f2a0ff7738305672e6d29f007f24141defc14a39ba9e48efbe771",
+        "decoded_bytes": 13266233,
+        "decoded_sha256": "92d8a859ff8f2a0ff7738305672e6d29f007f24141defc14a39ba9e48efbe771"
+      },
+      "plan": {
+        "file": "qwen4/plan-00004-of-00020.jsonl.gz",
+        "bytes": 1173278,
+        "sha256": "479ebe09e13a9abd9ec4ca7ac2bcdd51671eb8dd44ff6964ccfc7b9bd0834f9a",
+        "decoded_bytes": 3517888,
+        "decoded_sha256": "c6179f39210d7af0a2c63ad5b36f68bf8de546cd0d8b9860edd8679f3d2b23af"
+      },
+      "packed": {
+        "file": "qwen4/token-00004-of-00020.u32le.gz",
+        "bytes": 3902189,
+        "sha256": "973bd2f54471f228840f81d997ff945529ccfe18862e0778ff6f4e3fd400f4ad",
+        "decoded_bytes": 18171264,
+        "decoded_sha256": "2e7e1b3b4fc60329782aafc6cd20ad97985a3dcbf0740ffe32c2587223131ce0"
+      }
+    },
+    {
+      "row_start": 20000,
+      "rows": 5000,
+      "token_start": 18369397,
+      "tokens": 4625495,
+      "data": {
+        "file": "data/train-00005-of-00020.jsonl",
+        "bytes": 13420372,
+        "sha256": "72ea8267f9a6d222d1c0390d7c290f80170468d233f3260ba0ba67bdb4cc93be",
+        "decoded_bytes": 13420372,
+        "decoded_sha256": "72ea8267f9a6d222d1c0390d7c290f80170468d233f3260ba0ba67bdb4cc93be"
+      },
+      "plan": {
+        "file": "qwen4/plan-00005-of-00020.jsonl.gz",
+        "bytes": 1171259,
+        "sha256": "f53a9eabf9497bafdfa433fab43b34850ee982e5ed98278b6b4f5c87eaa390cc",
+        "decoded_bytes": 3504507,
+        "decoded_sha256": "71f45e913dde33191f3d2b9bff9e56b25ad8b8b4b955e459db5f220ec55be9aa"
+      },
+      "packed": {
+        "file": "qwen4/token-00005-of-00020.u32le.gz",
+        "bytes": 3960445,
+        "sha256": "8a208e8dee495cfeae5c9f4981ae92dcbb0015296240a61fa16cc75404224327",
+        "decoded_bytes": 18501980,
+        "decoded_sha256": "8d9c351f12cb78ff4fddd5797e1157a6b374efcfefd8aaaf70818c609d2bccc9"
+      }
+    },
+    {
+      "row_start": 25000,
+      "rows": 5000,
+      "token_start": 22994892,
+      "tokens": 4580971,
+      "data": {
+        "file": "data/train-00006-of-00020.jsonl",
+        "bytes": 13332743,
+        "sha256": "fc8333abb1ce1ec802e52ae11bcdf2f1084312e558806403ed0bac3349d61797",
+        "decoded_bytes": 13332743,
+        "decoded_sha256": "fc8333abb1ce1ec802e52ae11bcdf2f1084312e558806403ed0bac3349d61797"
+      },
+      "plan": {
+        "file": "qwen4/plan-00006-of-00020.jsonl.gz",
+        "bytes": 1172750,
+        "sha256": "7b4b261997a74659a5f46884acd0bfca7c39bc76e593c3d16de637ac36088b1a",
+        "decoded_bytes": 3517322,
+        "decoded_sha256": "b94c76cf49045794a23f545a59fbfb9646ea3377bde508e6edffa846f79015ea"
+      },
+      "packed": {
+        "file": "qwen4/token-00006-of-00020.u32le.gz",
+        "bytes": 3925415,
+        "sha256": "54a9bce32911e60289af381c624402928eec226b8660482fc94f5410f0091dfc",
+        "decoded_bytes": 18323884,
+        "decoded_sha256": "0bc73ca8e4e772bcc7f88d5994c77fbad24b4ccbd3f2b3a684172b2574e6683b"
+      }
+    },
+    {
+      "row_start": 30000,
+      "rows": 5000,
+      "token_start": 27575863,
+      "tokens": 4638042,
+      "data": {
+        "file": "data/train-00007-of-00020.jsonl",
+        "bytes": 13446247,
+        "sha256": "bc74e15f86c8bd00b768492c3fc752f82cfc6dce5b89a3386fa583199207f36a",
+        "decoded_bytes": 13446247,
+        "decoded_sha256": "bc74e15f86c8bd00b768492c3fc752f82cfc6dce5b89a3386fa583199207f36a"
+      },
+      "plan": {
+        "file": "qwen4/plan-00007-of-00020.jsonl.gz",
+        "bytes": 1173264,
+        "sha256": "117e122374741f6d2ec85c56d7b2877dc930be657ec9a3dae365920a524f4cb9",
+        "decoded_bytes": 3516594,
+        "decoded_sha256": "fad5d21d386dc59d9008b176ba58ec6216236f74b1998a08935f121399e7a7e5"
+      },
+      "packed": {
+        "file": "qwen4/token-00007-of-00020.u32le.gz",
+        "bytes": 3956646,
+        "sha256": "d702537d8582afed7ca593a99954f29e8c7adcb2909ea70f42829911bac4c87f",
+        "decoded_bytes": 18552168,
+        "decoded_sha256": "7400c3c34e9dd2429fa421eb082c782d3bb2a0cb92e4fffed081c7987e937596"
+      }
+    },
+    {
+      "row_start": 35000,
+      "rows": 5000,
+      "token_start": 32213905,
+      "tokens": 4590236,
+      "data": {
+        "file": "data/train-00008-of-00020.jsonl",
+        "bytes": 13341118,
+        "sha256": "d2e1874fbcadef1f82d77188e8560941e8ec19aa0a7801288864467aaa009825",
+        "decoded_bytes": 13341118,
+        "decoded_sha256": "d2e1874fbcadef1f82d77188e8560941e8ec19aa0a7801288864467aaa009825"
+      },
+      "plan": {
+        "file": "qwen4/plan-00008-of-00020.jsonl.gz",
+        "bytes": 1172097,
+        "sha256": "a2394c72845f2dbf9791dd3e6bfd721acebdc634b45308e51710fb7853c304a8",
+        "decoded_bytes": 3525973,
+        "decoded_sha256": "ed8f16e8ddb3b7d2f5926097fd6599fef2d35cac2b6e81f3995639c3d2972e0d"
+      },
+      "packed": {
+        "file": "qwen4/token-00008-of-00020.u32le.gz",
+        "bytes": 3917157,
+        "sha256": "09da5809592010a50fd06ec6529e1cd0d23e1d210d4bbea30ceda715e35c6fb5",
+        "decoded_bytes": 18360944,
+        "decoded_sha256": "6780cd57c7c81ea25533d252fdee7cb6728967cca796cbd090b60820a98f5ca7"
+      }
+    },
+    {
+      "row_start": 40000,
+      "rows": 5000,
+      "token_start": 36804141,
+      "tokens": 4528031,
+      "data": {
+        "file": "data/train-00009-of-00020.jsonl",
+        "bytes": 13228419,
+        "sha256": "27913b6c269fabbf6c29d438eb69937f26dcb53c7c96bdffbea8de40051b04ba",
+        "decoded_bytes": 13228419,
+        "decoded_sha256": "27913b6c269fabbf6c29d438eb69937f26dcb53c7c96bdffbea8de40051b04ba"
+      },
+      "plan": {
+        "file": "qwen4/plan-00009-of-00020.jsonl.gz",
+        "bytes": 1173155,
+        "sha256": "764f6aece6e82757cc1cf0df4bd8683aedb340a06835ba1dc890906326435556",
+        "decoded_bytes": 3527679,
+        "decoded_sha256": "3955e8b7418c9b081bb74fdd5473b42a29ed64fbffd0338a56f075821ab3c032"
+      },
+      "packed": {
+        "file": "qwen4/token-00009-of-00020.u32le.gz",
+        "bytes": 3892111,
+        "sha256": "f748932fb31b8f99434ab043c1d6449d66c76707f1da80167795fbd8f7caffaa",
+        "decoded_bytes": 18112124,
+        "decoded_sha256": "aeebeb0e2d06e3b6f54d2400f9f05839b19e6600359bc491d0c43556d15c5014"
+      }
+    },
+    {
+      "row_start": 45000,
+      "rows": 5000,
+      "token_start": 41332172,
+      "tokens": 4589978,
+      "data": {
+        "file": "data/train-00010-of-00020.jsonl",
+        "bytes": 13335472,
+        "sha256": "7ec50b43572c0b1ca9afc6a3d7e71a6fc5c8b88e82a0981263751c4a0ee8cf40",
+        "decoded_bytes": 13335472,
+        "decoded_sha256": "7ec50b43572c0b1ca9afc6a3d7e71a6fc5c8b88e82a0981263751c4a0ee8cf40"
+      },
+      "plan": {
+        "file": "qwen4/plan-00010-of-00020.jsonl.gz",
+        "bytes": 1174255,
+        "sha256": "30cb178056e760a8aa983451a4fa55af07fcc16394f5f8f544aae2c311c467c1",
+        "decoded_bytes": 3531113,
+        "decoded_sha256": "95820a706ea64799565c2a9f04c33692dfa42954a22d5aed6c76e83ec6b8bfcc"
+      },
+      "packed": {
+        "file": "qwen4/token-00010-of-00020.u32le.gz",
+        "bytes": 3927103,
+        "sha256": "d67ccf5a64ee39bd46df408c120d65d0163314ee18dbbb3a6cadcf8513ec89cd",
+        "decoded_bytes": 18359912,
+        "decoded_sha256": "5cc877abeb0fdce277bcad6fb34cb09cfc37083e0530d779db00e19260b8e6f5"
+      }
+    },
+    {
+      "row_start": 50000,
+      "rows": 5000,
+      "token_start": 45922150,
+      "tokens": 4574650,
+      "data": {
+        "file": "data/train-00011-of-00020.jsonl",
+        "bytes": 13317972,
+        "sha256": "68bf84a2cb09ff1c9a49a9d54b0d1c547c1f1349f16f60a64a45fe74144f52e8",
+        "decoded_bytes": 13317972,
+        "decoded_sha256": "68bf84a2cb09ff1c9a49a9d54b0d1c547c1f1349f16f60a64a45fe74144f52e8"
+      },
+      "plan": {
+        "file": "qwen4/plan-00011-of-00020.jsonl.gz",
+        "bytes": 1173062,
+        "sha256": "4ea06dc2644534fc17d8adb0d316fbf130901609131b790a838363f312832d86",
+        "decoded_bytes": 3531028,
+        "decoded_sha256": "73102e74d35cd46b9c48ed8f33705ea590ca03300b1cd127b2f726ef9190c730"
+      },
+      "packed": {
+        "file": "qwen4/token-00011-of-00020.u32le.gz",
+        "bytes": 3912996,
+        "sha256": "a4806646bb6acb78c243879e599a8654d26e0c7d5c43a21f48e0ebe07c8dfed1",
+        "decoded_bytes": 18298600,
+        "decoded_sha256": "d9e5c7a3b83e72a3dd97f6385ee904d94f850e6d9b401369bdf712d0329a3bde"
+      }
+    },
+    {
+      "row_start": 55000,
+      "rows": 5000,
+      "token_start": 50496800,
+      "tokens": 4587077,
+      "data": {
+        "file": "data/train-00012-of-00020.jsonl",
+        "bytes": 13348069,
+        "sha256": "f61ca006714a957f5464378bcf472d71dc8ba060c1fefc3ded52428010ac083b",
+        "decoded_bytes": 13348069,
+        "decoded_sha256": "f61ca006714a957f5464378bcf472d71dc8ba060c1fefc3ded52428010ac083b"
+      },
+      "plan": {
+        "file": "qwen4/plan-00012-of-00020.jsonl.gz",
+        "bytes": 1171888,
+        "sha256": "391dfd9f0e4dc2cc3d56841cca784d6a842a46dcc1d6ab3aca121c5c463a59e3",
+        "decoded_bytes": 3529231,
+        "decoded_sha256": "4c2d6d8c52567723eb5ed991fcb660d591c7e3af881d8523db8a73e224a77aba"
+      },
+      "packed": {
+        "file": "qwen4/token-00012-of-00020.u32le.gz",
+        "bytes": 3914836,
+        "sha256": "2091f4d773e619b09a1425e183275356dd01ccbb28453007de67c1c5e0ac3163",
+        "decoded_bytes": 18348308,
+        "decoded_sha256": "80cf6e109ba747f67a7a7a51180e453b6cd467b5c8b2883c589bca4e7263fabd"
+      }
+    },
+    {
+      "row_start": 60000,
+      "rows": 5000,
+      "token_start": 55083877,
+      "tokens": 4537583,
+      "data": {
+        "file": "data/train-00013-of-00020.jsonl",
+        "bytes": 13243454,
+        "sha256": "771a5477d66ca3f5eb0728b69b2cd0cedf59c5058fc93f249370ff4831bf315f",
+        "decoded_bytes": 13243454,
+        "decoded_sha256": "771a5477d66ca3f5eb0728b69b2cd0cedf59c5058fc93f249370ff4831bf315f"
+      },
+      "plan": {
+        "file": "qwen4/plan-00013-of-00020.jsonl.gz",
+        "bytes": 1175481,
+        "sha256": "d7956e0b22b9cef7d4f7da2e19da20d57765a1c5dcc17849a69c0f4735e429c3",
+        "decoded_bytes": 3533332,
+        "decoded_sha256": "269c6dd5c08d1a6b812685fa8021b842a9a838816172e14d06ca0c9d92055201"
+      },
+      "packed": {
+        "file": "qwen4/token-00013-of-00020.u32le.gz",
+        "bytes": 3875122,
+        "sha256": "208032da47838d4cbab9e5013362f561ea7a82a1879f4d7f35444e2e5b934bf6",
+        "decoded_bytes": 18150332,
+        "decoded_sha256": "9ac15e190542106ebbd94424fec15c544f3c49ba17209ad7d6951cb581659246"
+      }
+    },
+    {
+      "row_start": 65000,
+      "rows": 5000,
+      "token_start": 59621460,
+      "tokens": 4605268,
+      "data": {
+        "file": "data/train-00014-of-00020.jsonl",
+        "bytes": 13377544,
+        "sha256": "d940a3366e168634797824ba6e8ade5deab514520e3b31ff566e0faf93c300b9",
+        "decoded_bytes": 13377544,
+        "decoded_sha256": "d940a3366e168634797824ba6e8ade5deab514520e3b31ff566e0faf93c300b9"
+      },
+      "plan": {
+        "file": "qwen4/plan-00014-of-00020.jsonl.gz",
+        "bytes": 1174485,
+        "sha256": "11e670dbeb0b28ffb1fac10ae7de329c1871c5b63f90ab09ab1f46e5e91627b2",
+        "decoded_bytes": 3544824,
+        "decoded_sha256": "6d50edb96607b26d2d7e341c1cfb2936cf23c5e8236c90f495248f658972cfa9"
+      },
+      "packed": {
+        "file": "qwen4/token-00014-of-00020.u32le.gz",
+        "bytes": 3929601,
+        "sha256": "02346d04cf82f1fba6b78f9e7860fa0215c69209fa41f1d685db2be0347baace",
+        "decoded_bytes": 18421072,
+        "decoded_sha256": "1c038384aa576932257f28ab26865cf3290474b36cff153d8088989af1a5a91f"
+      }
+    },
+    {
+      "row_start": 70000,
+      "rows": 5000,
+      "token_start": 64226728,
+      "tokens": 4573624,
+      "data": {
+        "file": "data/train-00015-of-00020.jsonl",
+        "bytes": 13304285,
+        "sha256": "09eed1ccf740cb5737f0cbedc9c78b7755430add63ec04b395d798957fdde4f8",
+        "decoded_bytes": 13304285,
+        "decoded_sha256": "09eed1ccf740cb5737f0cbedc9c78b7755430add63ec04b395d798957fdde4f8"
+      },
+      "plan": {
+        "file": "qwen4/plan-00015-of-00020.jsonl.gz",
+        "bytes": 1174078,
+        "sha256": "f23f37c8f985310bd330918fdc341afc9fa6abb46c9a504443b514f1fa999edc",
+        "decoded_bytes": 3535010,
+        "decoded_sha256": "92935ee7c01655b9b21694b06aa555e604796e4182ee6995b6e764663b12180b"
+      },
+      "packed": {
+        "file": "qwen4/token-00015-of-00020.u32le.gz",
+        "bytes": 3914270,
+        "sha256": "1006903534ef1ebd4391757bcf31ec4ad0bfb55a9bb83b319fa17f58d248eaf0",
+        "decoded_bytes": 18294496,
+        "decoded_sha256": "737db4b8fd3f0dd3a5a9d3aae2e42a80276ab0ef3a364ba2350e14382c197e49"
+      }
+    },
+    {
+      "row_start": 75000,
+      "rows": 5000,
+      "token_start": 68800352,
+      "tokens": 4584514,
+      "data": {
+        "file": "data/train-00016-of-00020.jsonl",
+        "bytes": 13332423,
+        "sha256": "b8527177243e741b5284cd261340af30540f5dca9c5b3604acc4abf04354bb2e",
+        "decoded_bytes": 13332423,
+        "decoded_sha256": "b8527177243e741b5284cd261340af30540f5dca9c5b3604acc4abf04354bb2e"
+      },
+      "plan": {
+        "file": "qwen4/plan-00016-of-00020.jsonl.gz",
+        "bytes": 1170470,
+        "sha256": "a4512ee304e62e2ff8e221248ddf4e19909bbac4c5da9b4e840a290d46e10d4a",
+        "decoded_bytes": 3524336,
+        "decoded_sha256": "b44384d2eeec9e1e7aab49bc9a974bc28155e9ef91d250ac27d11d00368af646"
+      },
+      "packed": {
+        "file": "qwen4/token-00016-of-00020.u32le.gz",
+        "bytes": 3902755,
+        "sha256": "9df8c9f774529579b81e8dc39b96de32eac58aea45310f007377a018c70a1e76",
+        "decoded_bytes": 18338056,
+        "decoded_sha256": "f0c4a18a7eedc11e282c14dce9bf7cc803b9dc715a278ff43bbf5412a8dec63a"
+      }
+    },
+    {
+      "row_start": 80000,
+      "rows": 5000,
+      "token_start": 73384866,
+      "tokens": 4649314,
+      "data": {
+        "file": "data/train-00017-of-00020.jsonl",
+        "bytes": 13451949,
+        "sha256": "7b3a9514b30abd39cc011cf1ccd3865589d6c4048ad8e871001b6108066dbcba",
+        "decoded_bytes": 13451949,
+        "decoded_sha256": "7b3a9514b30abd39cc011cf1ccd3865589d6c4048ad8e871001b6108066dbcba"
+      },
+      "plan": {
+        "file": "qwen4/plan-00017-of-00020.jsonl.gz",
+        "bytes": 1174996,
+        "sha256": "dab6ab8a9692e5874e70f39962aec8992988f9a1960c09045466f4f585d0b4d5",
+        "decoded_bytes": 3539255,
+        "decoded_sha256": "793979907f91c8063f479ab280a03201464fde49c2f639eb64312c88cb092185"
+      },
+      "packed": {
+        "file": "qwen4/token-00017-of-00020.u32le.gz",
+        "bytes": 3957895,
+        "sha256": "eaf6aaf2bb3c4b428cf21a90ba6dea04be2bbcc939bce5d2e850c8280a457b11",
+        "decoded_bytes": 18597256,
+        "decoded_sha256": "e2f424fe33ce5ca57def7b9df23d8a7f24907c7859d99775785699e118b821c3"
+      }
+    },
+    {
+      "row_start": 85000,
+      "rows": 5000,
+      "token_start": 78034180,
+      "tokens": 4628839,
+      "data": {
+        "file": "data/train-00018-of-00020.jsonl",
+        "bytes": 13424736,
+        "sha256": "f6ec0bc4c2d3dc92f9f8f290ad7e0719cedf3498f0f3662d4ad831a50b2a4716",
+        "decoded_bytes": 13424736,
+        "decoded_sha256": "f6ec0bc4c2d3dc92f9f8f290ad7e0719cedf3498f0f3662d4ad831a50b2a4716"
+      },
+      "plan": {
+        "file": "qwen4/plan-00018-of-00020.jsonl.gz",
+        "bytes": 1177723,
+        "sha256": "ee1af19f8023bfc4d608100e6a54326fc204e1568946b6caaa384ce783e429d8",
+        "decoded_bytes": 3556725,
+        "decoded_sha256": "e90b7460ace621ff89b8b5d686d348ec95a12ffc0cf42f83c7431422c31e3ebd"
+      },
+      "packed": {
+        "file": "qwen4/token-00018-of-00020.u32le.gz",
+        "bytes": 3936051,
+        "sha256": "2069e24e177eea61ae9cee6f40f76e8ac5fd3b20362ff313ce8611c30d8c99bc",
+        "decoded_bytes": 18515356,
+        "decoded_sha256": "91f95c1dd48e531a5f377dbdf21c64d4e68058f22c3930a158e6c5246ff4dddc"
+      }
+    },
+    {
+      "row_start": 90000,
+      "rows": 5000,
+      "token_start": 82663019,
+      "tokens": 4605006,
+      "data": {
+        "file": "data/train-00019-of-00020.jsonl",
+        "bytes": 13359629,
+        "sha256": "e9785964d8dd228c4adb89b6942798664ff1b80b0458935dfd778206b8f4bb50",
+        "decoded_bytes": 13359629,
+        "decoded_sha256": "e9785964d8dd228c4adb89b6942798664ff1b80b0458935dfd778206b8f4bb50"
+      },
+      "plan": {
+        "file": "qwen4/plan-00019-of-00020.jsonl.gz",
+        "bytes": 1169398,
+        "sha256": "a2094bd0a473811dd8f8673e16055dd499aab767d960f74ded31c14270518327",
+        "decoded_bytes": 3509849,
+        "decoded_sha256": "2b2fa5aad86dffd43c25228fcb4b7d7dfd7b5827164f4d150469fd714497dfaa"
+      },
+      "packed": {
+        "file": "qwen4/token-00019-of-00020.u32le.gz",
+        "bytes": 3914264,
+        "sha256": "e377e9ae945bbe394cf01d127ed6880c3e278a91a76288130eb7fa806b16d411",
+        "decoded_bytes": 18420024,
+        "decoded_sha256": "f7a24453b3866e03d198ed70e2173273b645be6b3198900fa55ea8d5615ea8a5"
+      }
+    },
+    {
+      "row_start": 95000,
+      "rows": 4828,
+      "token_start": 87268025,
+      "tokens": 4395805,
+      "data": {
+        "file": "data/train-00020-of-00020.jsonl",
+        "bytes": 12839575,
+        "sha256": "f598f94fce18b14eb9cecd74ae4f9411bf16341b2889126da638d2337325653c",
+        "decoded_bytes": 12839575,
+        "decoded_sha256": "f598f94fce18b14eb9cecd74ae4f9411bf16341b2889126da638d2337325653c"
+      },
+      "plan": {
+        "file": "qwen4/plan-00020-of-00020.jsonl.gz",
+        "bytes": 1135748,
+        "sha256": "e4806a1fe8523c0f14187b7b86fdf0a0c86dfb3e357d4879f796e8f882004ae5",
+        "decoded_bytes": 3419461,
+        "decoded_sha256": "c26194504b4bb6608f2fc4d3482dd4010ff8a29dcf403f8d5f5ba04bf5f761c5"
+      },
+      "packed": {
+        "file": "qwen4/token-00020-of-00020.u32le.gz",
+        "bytes": 3755309,
+        "sha256": "9b90164dfd5a884b38838d874b6e4b479bc87e78e5597fa662f59a121e53a950",
+        "decoded_bytes": 17583220,
+        "decoded_sha256": "3d3f9dd6a032b455e41c52ef4f9c810b266cf888badb32232e6af5a475250a9f"
+      }
+    }
+  ],
+  "origins": {
+    "constructed": 82368,
+    "ue554-derived": 17460
+  },
+  "message_patterns": {
+    "user/assistant": 94384,
+    "user/assistant/user/assistant": 3908,
+    "user/assistant/tool/assistant": 1536
+  }
+}
